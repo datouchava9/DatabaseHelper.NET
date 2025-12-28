@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G20_DatabaseHelper", "G20_DatabaseHelper\G20_DatabaseHelper.csproj", "{665DD008-47F2-401D-906C-9E49055D072A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatabaseHelper.SqlServer", "DatabaseHelper.SqlServer\DatabaseHelper.SqlServer.csproj", "{FB5DA319-C645-43DE-9F42-213DFD43D1AE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatabaseHelper.Oracle", "DatabaseHelper.Oracle\DatabaseHelper.Oracle.csproj", "{189A78EB-AD5C-46AC-A201-68F3DA02B06F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatabaseHelper.MySql", "DatabaseHelper.MySql\DatabaseHelper.MySql.csproj", "{086EC175-F580-46E3-8998-C8E72EBAE3C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DatabaseHelper.Common", "DatabaseHelper.Common\DatabaseHelper.Common.csproj", "{1FE7E130-0269-4A60-AAFE-CB58881F56AB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{665DD008-47F2-401D-906C-9E49055D072A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{665DD008-47F2-401D-906C-9E49055D072A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{665DD008-47F2-401D-906C-9E49055D072A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{665DD008-47F2-401D-906C-9E49055D072A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FB5DA319-C645-43DE-9F42-213DFD43D1AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB5DA319-C645-43DE-9F42-213DFD43D1AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB5DA319-C645-43DE-9F42-213DFD43D1AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB5DA319-C645-43DE-9F42-213DFD43D1AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{189A78EB-AD5C-46AC-A201-68F3DA02B06F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{189A78EB-AD5C-46AC-A201-68F3DA02B06F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{189A78EB-AD5C-46AC-A201-68F3DA02B06F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{189A78EB-AD5C-46AC-A201-68F3DA02B06F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{086EC175-F580-46E3-8998-C8E72EBAE3C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{086EC175-F580-46E3-8998-C8E72EBAE3C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{086EC175-F580-46E3-8998-C8E72EBAE3C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{086EC175-F580-46E3-8998-C8E72EBAE3C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1FE7E130-0269-4A60-AAFE-CB58881F56AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1FE7E130-0269-4A60-AAFE-CB58881F56AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1FE7E130-0269-4A60-AAFE-CB58881F56AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1FE7E130-0269-4A60-AAFE-CB58881F56AB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {008064EA-52A8-459B-B1D6-31BF6F18A34B}
+	EndGlobalSection
+EndGlobal
